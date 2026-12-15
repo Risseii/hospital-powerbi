@@ -21,7 +21,7 @@ María Auxiliadora Hospital has a serious problem with missed appointments: many
 - **DAX:** For calculating measures.
 
 ## 4. 🔄 Data Processing (ETL)
-- **Cleaning:** Removal of duplicate records and purging of irrelevant columns to optimize model weight.
+- **Cleaning:** Removal of duplicate records in the specialties table and purging of irrelevant columns to optimize model weight.
 - **Time Intelligence:** Creation of a calendar table, designed to analyze specific trends for the 2023 period.
 
 ## 5. ⚙️ Data Modeling
@@ -45,8 +45,8 @@ Implementation of a Star Schema, facilitating scalability and query speed.
 - 📌 **Longest waits:** Among specialties with real activity, Physical Medicine and Rehabilitation (43 days), Endocrinology (33 days) and Rheumatology (30 days) have the longest average waiting times.
 - 📌 **Alert in Physical Medicine and Rehabilitation:** This specialty is in a critical situation, with a no-show rate of 98.1% (17,332 missed appointments) and the longest average wait (43 days), which suggests that the long wait discourages attendance.
 - 📌 **Wait and no-show are only weakly related:** Across specialties, the correlation between average waiting time and no-show rate is r = 0.23. Waiting time alone does not explain no-shows, so other causes should be reviewed by specialty.
-- 📌 **Specialties with no recorded attendance:** 17 specialties, including Nutrition and Endocrinology, Mental Health, High-risk Gynecology, Pediatric Neurology and Pediatric Dermatology, did not record a single attended appointment in 2023 (20,212 appointments). Pediatric Dermatology also has the longest average wait in the hospital (59 days).
-- 📌 **Anomaly in Pediatric Dermatology:** A pattern of non-attendance was detected on January 31, 2023, where 100% of patients (14 appointments) scheduled specifically on Tuesdays did not attend. This finding suggests an operational disconnect, such as an error in communicating the specialist's availability or an administrative closure not recorded in the appointment system, resulting in a total loss of efficiency for that shift.
+- 📌 **Specialties with no recorded attendance:** 17 specialties, including Nutrition and Endocrinology, Mental Health, High-risk Gynecology, Pediatric Neurology and Pediatric Dermatology, did not record a single attended appointment in 2023 (20,212 appointments).
+- 📌 **Anomaly in Pediatric Dermatology:** All 14 appointments of this specialty in 2023 were scheduled on Tuesday, January 31, and none was attended. This suggests an operational disconnect, such as an error in communicating the specialist's availability or an administrative closure not recorded in the appointment system.
 - 📌 **Obstetrics above the hospital average every month:** Its no-show rate is 55.5% versus 31.9% for the hospital, and it stays above the average in all 12 months of 2023.
 - 📌 **Financial Performance:** Despite attendance issues, Ophthalmology, Psychiatry and Cardiology lead in revenue, consolidating themselves as the economic pillars of the hospital during the period analyzed.
 
@@ -62,7 +62,7 @@ Implementation of a Star Schema, facilitating scalability and query speed.
 
 
 ## 9. Conclusions and Recommendations
-- **Intervention in critical cases:** Long waiting times are concentrated in a few specialties, led by Physical Medicine and Rehabilitation (43 days) and Pediatric Dermatology (59 days). An audit is recommended in these areas to determine whether the delay is due to a lack of medical staff, an oversupply of appointments, or another reason.
+- **Intervention in critical cases:** Long waiting times are concentrated in a few specialties, led by Physical Medicine and Rehabilitation (43 days), Endocrinology (33 days) and Rheumatology (30 days). An audit is recommended in these areas to determine whether the delay is due to a lack of medical staff, an oversupply of appointments, or another reason.
 - **Reminder System:** Implement alerts (SMS/WhatsApp) specifically in the 17 specialties with total abandonment and in Physical Medicine and Rehabilitation.
 - **Synchronization of Medical Schedules:** It is necessary to audit specialties with no attendance during specific periods to ensure that the appointment system schedules coincide with the actual availability of physicians, thus preventing patients from occupying slots on days when the service is not operational.
 - **Resource optimization:** Reassign staff from specialties with 100% non-attendance to areas of greater demand and revenue, thus maximizing the use of hospital infrastructure.
