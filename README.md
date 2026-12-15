@@ -52,10 +52,11 @@ Implementation of a Star Schema, facilitating scalability and query speed.
 
 ## 8. 📊 Dashboard preview
 - **Page 1, Performance:** Executive summary with the four KPIs and the ranking of specialties with the highest no-show rate. A button switches to the specialties with no recorded attendance.
-<img width="2397" height="1347" alt="Screenshot 2026-12-15 201556" src="https://github.com/user-attachments/assets/b3d43279-7f98-480a-ba88-64a83bab8264" />
+<img width="2397" height="1344" alt="image" src="https://github.com/user-attachments/assets/59bbb7d8-a1c8-492e-bd5b-885c5a52f83c" />
 
 - **Page 2, Value by specialty:** Specialties with the longest waits, the relationship between waiting time and no-show, and the top specialties by revenue.
-<img width="2184" height="1221" alt="Specialties" src="https://github.com/user-attachments/assets/246a6f6b-876e-4122-adfe-90a264a5cdd3" />
+<img width="2385" height="1347" alt="image" src="https://github.com/user-attachments/assets/77166a6f-3bc2-4217-9bd7-c80dfa180852" />
+
 
 - **Page 3, Specialty detail (drillthrough):** Right click on a specialty and choose "Drill through" to see its KPIs, its monthly no-show rate and its no-show rate by day of the week, each compared with the hospital average. The month filter selected on page 1 is kept.
  <img width="1311" height="1227" alt="detail" src="https://github.com/user-attachments/assets/f4df6d73-ee9e-44e0-9051-dcac05560a82" />
