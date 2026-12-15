@@ -6,7 +6,7 @@
 This project presents an analysis of medical appointment management at María Auxiliadora Hospital. The main objective is to transform data into strategic information to optimize hospital management and improve the quality of patient care by monitoring key performance indicators (KPIs).
 
 ## 2. 🔍 The problem
-María Auxiliadora Hospital has a serious problem with missed appointments: many patients book an appointment but do not show up for their consultation. In 2023, 143,646 of 450,629 appointments (31.9%) were not attended. Some consultation rooms operate empty because no one attends, which results in a significant loss of medical time, while other patients continue to wait weeks to be seen.
+María Auxiliadora Hospital has a serious problem with missed appointments: many patients book an appointment but do not show up for their consultation. In 2023, 143,644 of 450,627 appointments (31.9%) were not attended. Some consultation rooms operate empty because no one attends, which results in a significant loss of medical time, while other patients continue to wait weeks to be seen.
 
 **Key business questions:**
 - Which specialties have the biggest bottlenecks in waiting times?
