@@ -21,7 +21,7 @@ El Hospital María Auxiliadora tiene un serio problema de citas perdidas: muchos
 - **DAX:** Para el cálculo de medidas.
 
 ## 4. 🔄 Procesamiento de Datos (ETL)
-- **Limpieza:** Eliminación de registros duplicados y depuración de columnas irrelevantes para optimizar el peso del modelo.
+- **Limpieza:** Eliminación de registros duplicados en la tabla de especialidades y depuración de columnas irrelevantes para optimizar el peso del modelo.
 - **Inteligencia de Tiempo:** Creación de una tabla calendario, diseñada para analizar las tendencias específicas del periodo 2023.
 
 ## 5. ⚙️ Modelado de datos
@@ -45,8 +45,8 @@ Implementación de un Esquema de Estrella (Star Schema), facilitando la escalabi
 - 📌 **Mayores tiempos de espera:** Entre las especialidades con actividad real, Medicina Física y Rehabilitación (43 días), Endocrinología (33 días) y Reumatología (30 días) tienen los mayores tiempos de espera promedio.
 - 📌 **Alerta en Medicina Física y Rehabilitación:** Esta especialidad presenta una situación crítica, con una tasa de inasistencia del 98.1% (17,332 citas no atendidas) y la mayor espera promedio (43 días), lo que sugiere que la larga espera desincentiva la asistencia.
 - 📌 **Espera e inasistencia tienen una relación débil:** Entre especialidades, la correlación entre tiempo de espera promedio y tasa de inasistencia es r = 0.23. La espera por sí sola no explica la inasistencia, por lo que conviene revisar otras causas por especialidad.
-- 📌 **Especialidades sin asistencia registrada:** 17 especialidades, entre ellas Nutrición y Endocrinología, Salud Mental, Ginecología de Alto Riesgo, Neurología Pediátrica y Dermatología Pediátrica, no registraron ninguna cita atendida en 2023 (20,212 citas). Dermatología Pediátrica tiene además la mayor espera promedio del hospital (59 días).
-- 📌 **Anomalía en dermatología pediátrica:** Se detectó un patrón de inasistencia el día 31 de enero de 2023, donde el 100% de los pacientes (14 citas) programados específicamente los martes no asistieron. Este hallazgo sugiere una desconexión operativa, como un error en la comunicación de la disponibilidad del especialista o un cierre administrativo no registrado en el sistema de citas, resultando en una pérdida total de eficiencia para ese turno.
+- 📌 **Especialidades sin asistencia registrada:** 17 especialidades, entre ellas Nutrición y Endocrinología, Salud Mental, Ginecología de Alto Riesgo, Neurología Pediátrica y Dermatología Pediátrica, no registraron ninguna cita atendida en 2023 (20,212 citas).
+- 📌 **Anomalía en Dermatología Pediátrica:** Las 14 citas de esta especialidad en 2023 se programaron el martes 31 de enero y ninguna fue atendida. Esto sugiere una desconexión operativa, como un error en la comunicación de la disponibilidad del especialista o un cierre administrativo no registrado en el sistema de citas.
 - 📌 **Obstetricia por encima del promedio todos los meses:** Su tasa de inasistencia es del 55.5% frente al 31.9% del hospital, y se mantiene por encima del promedio en los 12 meses de 2023.
 - 📌 **Rendimiento Financiero:** A pesar de los problemas de asistencia, Oftalmología, Psiquiatría y Cardiología lideran la recaudación, consolidándose como los pilares económicos del hospital durante el periodo analizado.
 
@@ -61,7 +61,7 @@ Implementación de un Esquema de Estrella (Star Schema), facilitando la escalabi
 <img width="1311" height="1227" alt="Detalle" src="https://github.com/user-attachments/assets/e98e4a5b-ad23-4b99-9690-6dd0e0f2fbc5" />
 
 ## 9. Conclusiones y Recomendaciones
-- **Intervención en casos críticos:** Los tiempos de espera largos se concentran en pocas especialidades, encabezadas por Medicina Física y Rehabilitación (43 días) y Dermatología Pediátrica (59 días). Se recomienda una auditoría en estas áreas para determinar si el retraso se debe a falta de personal médico, a una sobreoferta de citas u otro motivo.
+- **Intervención en casos críticos:** Los tiempos de espera largos se concentran en pocas especialidades, encabezadas por Medicina Física y Rehabilitación (43 días), Endocrinología (33 días) y Reumatología (30 días). Se recomienda una auditoría en estas áreas para determinar si el retraso se debe a falta de personal médico, a una sobreoferta de citas u otro motivo.
 - **Sistema de Recordatorios:** Implementar alertas (SMS/WhatsApp) específicamente en las 17 especialidades que presentan abandono total y en Medicina Física y Rehabilitación.
 - **Sincronización de agendas médicas:** Es necesario auditar las especialidades sin asistencia en periodos específicos para asegurar que los horarios del sistema de citas coincidan con la disponibilidad real de los médicos, evitando así que los pacientes ocupen cupos en días que el servicio no está operativo.
 - **Optimización de Recursos:** Reasignar el personal de especialidades con 100% de inasistencia hacia áreas de mayor demanda y recaudación, maximizando así el uso de la infraestructura hospitalaria.
