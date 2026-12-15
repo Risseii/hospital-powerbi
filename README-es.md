@@ -72,4 +72,4 @@ Implementación de un Esquema de Estrella (Star Schema), facilitando la escalabi
   - **Decisión Técnica:** Para efectos de este dashboard, se ha asumido el campo como Asistencia. Sin embargo, se recomienda estandarizar este campo en el origen para diferenciar la inasistencia.
 - **Umbral de los rankings:** El mínimo de 100 citas para entrar en los rankings es una decisión analítica para evitar tasas poco confiables.
 - **Especialidades sin citas atendidas:** 17 especialidades (20,212 citas) no tienen ninguna cita atendida registrada en 2023. Es posible que la asistencia no se registrara en el sistema. Se excluyen de los rankings y se recomienda validar el registro en el origen.
-- **Fechas inconsistentes:** Se excluyeron del cálculo de la espera (promedio y mediana) 4 citas cuya fecha de cita es anterior a la de solicitud. Siguen contando en los demás indicadores.
+- **Fechas inconsistentes:** Se excluyeron del cálculo de la espera (promedio y mediana) 4 citas cuya fecha de cita es anterior a la de solicitud.
