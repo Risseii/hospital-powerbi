@@ -74,4 +74,4 @@ Implementation of a Star Schema, facilitating scalability and query speed.
   - **Technical Decision:** For the purposes of this dashboard, the field has been assumed to be Attendance. However, it is recommended that this field be standardized at the source to differentiate non-attendance.
 - **Ranking threshold:** The minimum of 100 appointments to enter the rankings is an analytical decision to avoid unreliable rates.
 - **Specialties with no attended appointments:** 17 specialties (20,212 appointments) have no attended appointment recorded in 2023. Attendance may not have been recorded in the system. They are excluded from the rankings, and validating the record at the source is recommended.
-- **Inconsistent dates:** 4 appointments whose appointment date is earlier than their request date were excluded from the waiting time calculation (average and median). They still count in all other indicators.
+- **Inconsistent dates:** 4 appointments whose appointment date is earlier than their request date were excluded from the waiting time calculation (average and median).
