@@ -6,7 +6,7 @@
 Este proyecto presenta un análisis de la gestión de citas médicas en el Hospital María Auxiliadora. El objetivo principal es transformar datos en información estratégica para optimizar la gestión hospitalaria y mejorar la calidad de atención al paciente mediante el monitoreo de indicadores clave (KPIs).
 
 ## 2. 🔍 El problema
-El Hospital María Auxiliadora tiene un serio problema de citas perdidas: muchos pacientes reservan una cita, pero no llegan a la consulta. En 2023, 143,646 de 450,629 citas (31.9%) no fueron atendidas. Hay consultorios que operan vacíos porque nadie asiste, lo que genera una gran pérdida de tiempo médico, mientras que otros pacientes siguen esperando semanas para ser atendidos.
+El Hospital María Auxiliadora tiene un serio problema de citas perdidas: muchos pacientes reservan una cita, pero no llegan a la consulta. En 2023, 143,644 de 450,627 citas (31.9%) no fueron atendidas. Hay consultorios que operan vacíos porque nadie asiste, lo que genera una gran pérdida de tiempo médico, mientras que otros pacientes siguen esperando semanas para ser atendidos.
 
 **Preguntas clave de negocio:**
 - ¿Qué especialidades presentan los mayores cuellos de botella en tiempos de espera?
