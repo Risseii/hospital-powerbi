@@ -42,7 +42,7 @@ Implementación de un Esquema de Estrella (Star Schema), facilitando la escalabi
 **Reglas de los rankings:** Los rankings de inasistencia y de espera solo incluyen especialidades con al menos 100 citas y al menos una cita atendida, para que unidades pequeñas o sin actividad no distorsionen la comparación. Las 17 especialidades sin ninguna cita atendida en 2023 (20,212 citas) se muestran en una vista aparte.
 
 ## 7. 🚀 Insights de negocio
-- 📌 **Mayores tiempos de espera:** Entre las especialidades con actividad real, Medicina Física y Rehabilitación (43 días), Endocrinología (33 días) y Reumatología (30 días) tienen los mayores tiempos de espera promedio.
+- 📌 **Mayores tiempos de espera:** Entre las especialidades con al menos 100 citas y alguna atendida, Medicina Física y Rehabilitación (43 días), Endocrinología (33 días) y Reumatología (30 días) tienen los mayores tiempos de espera promedio.
 - 📌 **Alerta en Medicina Física y Rehabilitación:** Esta especialidad presenta una situación crítica, con una tasa de inasistencia del 98.1% (17,332 citas no atendidas) y la mayor espera promedio (43 días), lo que sugiere que la larga espera desincentiva la asistencia.
 - 📌 **Espera e inasistencia tienen una relación débil:** Entre especialidades, la correlación entre tiempo de espera promedio y tasa de inasistencia es r = 0.23. La espera por sí sola no explica la inasistencia, por lo que conviene revisar otras causas por especialidad.
 - 📌 **Especialidades sin asistencia registrada:** 17 especialidades, entre ellas Nutrición y Endocrinología, Salud Mental, Ginecología de Alto Riesgo, Neurología Pediátrica y Dermatología Pediátrica, no registraron ninguna cita atendida en 2023 (20,212 citas).
@@ -61,7 +61,7 @@ Implementación de un Esquema de Estrella (Star Schema), facilitando la escalabi
 <img width="1311" height="1227" alt="Detalle" src="https://github.com/user-attachments/assets/e98e4a5b-ad23-4b99-9690-6dd0e0f2fbc5" />
 
 ## 9. Conclusiones y Recomendaciones
-- **Intervención en casos críticos:** Los tiempos de espera largos se concentran en pocas especialidades, encabezadas por Medicina Física y Rehabilitación (43 días), Endocrinología (33 días) y Reumatología (30 días). Se recomienda una auditoría en estas áreas para determinar si el retraso se debe a falta de personal médico, a una sobreoferta de citas u otro motivo.
+- **Intervención en casos críticos:** Entre las especialidades con al menos 100 citas, los tiempos de espera largos se concentran en pocas, encabezadas por Medicina Física y Rehabilitación (43 días), Endocrinología (33 días) y Reumatología (30 días). Se recomienda una auditoría en estas áreas para determinar si el retraso se debe a falta de personal médico, a una sobreoferta de citas u otro motivo.
 - **Sistema de Recordatorios:** Implementar alertas (SMS/WhatsApp) específicamente en las 17 especialidades que presentan abandono total y en Medicina Física y Rehabilitación.
 - **Sincronización de agendas médicas:** Es necesario auditar las especialidades sin asistencia en periodos específicos para asegurar que los horarios del sistema de citas coincidan con la disponibilidad real de los médicos, evitando así que los pacientes ocupen cupos en días que el servicio no está operativo.
 - **Optimización de Recursos:** Reasignar el personal de especialidades con 100% de inasistencia hacia áreas de mayor demanda y recaudación, maximizando así el uso de la infraestructura hospitalaria.
