@@ -52,7 +52,7 @@ Implementación de un Esquema de Estrella (Star Schema), facilitando la escalabi
 
 ## 8. 📊 Previsualización del dashboard
 - **Página 1, Desempeño:** Resumen ejecutivo con los cuatro KPIs y el ranking de especialidades con mayor inasistencia. Un botón cambia a las especialidades sin asistencia registrada.
-<img width="2175" height="1227" alt="Dashboard Hospital Maria Auxiliadora" src="https://github.com/user-attachments/assets/92080542-81b1-47e8-a3bf-669b5de59de5" />
+<img width="2397" height="1347" alt="Screenshot 2026-12-15 201556" src="https://github.com/user-attachments/assets/45598074-6d8f-47c3-a064-8e65bb5c67dd" />
 
 - **Página 2, Valor por especialidad:** Especialidades con mayor espera, relación entre espera e inasistencia y especialidades con mayor recaudación.
 <img width="2184" height="1221" alt="Valor por especialidad" src="https://github.com/user-attachments/assets/37b1dfa4-042d-4994-aff0-42b2cd186977" />
