@@ -42,7 +42,7 @@ Implementation of a Star Schema, facilitating scalability and query speed.
 **Ranking rules:** The no-show and waiting time rankings only include specialties with at least 100 appointments and at least one attended appointment, so that small or inactive units do not distort the comparison. The 17 specialties with no attended appointments in 2023 (20,212 appointments) are reported in a separate view.
 
 ## 7. 🚀 Business Insights
-- 📌 **Longest waits:** Among specialties with real activity, Physical Medicine and Rehabilitation (43 days), Endocrinology (33 days) and Rheumatology (30 days) have the longest average waiting times.
+- 📌 **Longest waits:** Among specialties with at least 100 appointments and at least one attended, Physical Medicine and Rehabilitation (43 days), Endocrinology (33 days) and Rheumatology (30 days) have the longest average waiting times.
 - 📌 **Alert in Physical Medicine and Rehabilitation:** This specialty is in a critical situation, with a no-show rate of 98.1% (17,332 missed appointments) and the longest average wait (43 days), which suggests that the long wait discourages attendance.
 - 📌 **Wait and no-show are only weakly related:** Across specialties, the correlation between average waiting time and no-show rate is r = 0.23. Waiting time alone does not explain no-shows, so other causes should be reviewed by specialty.
 - 📌 **Specialties with no recorded attendance:** 17 specialties, including Nutrition and Endocrinology, Mental Health, High-risk Gynecology, Pediatric Neurology and Pediatric Dermatology, did not record a single attended appointment in 2023 (20,212 appointments).
@@ -62,7 +62,7 @@ Implementation of a Star Schema, facilitating scalability and query speed.
 
 
 ## 9. Conclusions and Recommendations
-- **Intervention in critical cases:** Long waiting times are concentrated in a few specialties, led by Physical Medicine and Rehabilitation (43 days), Endocrinology (33 days) and Rheumatology (30 days). An audit is recommended in these areas to determine whether the delay is due to a lack of medical staff, an oversupply of appointments, or another reason.
+- **Intervention in critical cases:** Among specialties with at least 100 appointments, long waiting times are concentrated in a few, led by Physical Medicine and Rehabilitation (43 days), Endocrinology (33 days) and Rheumatology (30 days). An audit is recommended in these areas to determine whether the delay is due to a lack of medical staff, an oversupply of appointments, or another reason.
 - **Reminder System:** Implement alerts (SMS/WhatsApp) specifically in the 17 specialties with total abandonment and in Physical Medicine and Rehabilitation.
 - **Synchronization of Medical Schedules:** It is necessary to audit specialties with no attendance during specific periods to ensure that the appointment system schedules coincide with the actual availability of physicians, thus preventing patients from occupying slots on days when the service is not operational.
 - **Resource optimization:** Reassign staff from specialties with 100% non-attendance to areas of greater demand and revenue, thus maximizing the use of hospital infrastructure.
