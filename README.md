@@ -52,7 +52,7 @@ Implementation of a Star Schema, facilitating scalability and query speed.
 
 ## 8. 📊 Dashboard preview
 - **Page 1, Performance:** Executive summary with the four KPIs and the ranking of specialties with the highest no-show rate. A button switches to the specialties with no recorded attendance.
-<img width="2175" height="1227" alt="Executive summary" src="https://github.com/user-attachments/assets/762a8656-f573-478d-b483-17103838850e" />
+<img width="2397" height="1347" alt="Screenshot 2026-12-15 201556" src="https://github.com/user-attachments/assets/b3d43279-7f98-480a-ba88-64a83bab8264" />
 
 - **Page 2, Value by specialty:** Specialties with the longest waits, the relationship between waiting time and no-show, and the top specialties by revenue.
 <img width="2184" height="1221" alt="Specialties" src="https://github.com/user-attachments/assets/246a6f6b-876e-4122-adfe-90a264a5cdd3" />
